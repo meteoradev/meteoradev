@@ -14,7 +14,7 @@ Based in Rostov-on-Don, Russia · open to remote
 
 - **Backend services** — REST API, gRPC, JWT auth, middleware, rate limiting, microservices
 - **Data layer** — PostgreSQL (sqlx, indexes, migrations), Redis (Cache-Aside, sessions)
-- **Async & messaging** — Kafka events, idempotency, retries with exponential backoff
+- **Async & messaging** — RabbitMQ, Kafka events, idempotency, retries with exponential backoff
 - **Testing as part of delivery** — unit & integration tests, `httptest`, Testcontainers, mocks
 - **Infrastructure** — Docker Compose with health checks, graceful shutdown, Linux, systemd
 
