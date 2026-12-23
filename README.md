@@ -6,7 +6,7 @@ Language is a tool — I pick it for the task, not the other way around.
 
 Based in Rostov-on-Don, Russia · open to remote  
 **Email:** vlaseyar@gmail.com  
-**Telegram:** [@meteora_backend](https://t.me/meteora_backend)
+**Telegram:** [@meteora_backend](https://t.me/meteora_backend)  
 **CV** [docs](https://docs.google.com/document/d/127QkbLDNb3HN1hQafRTVwFuBybIX0e9uPZDnda75Hvo/edit?usp=sharing)
 
 ---
