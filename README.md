@@ -40,7 +40,7 @@ Based in Rostov-on-Don, Russia · open to remote
 ## Featured projects
 
 **[fantastic-telegram](https://github.com/meteoradev/fantastic-telegram)** — Go microservice with REST API, JWT auth, rate limiting and Kafka events.  
-Moved from monolith to microservices: gRPC for sync calls, Kafka for async. Redis Cache-Aside cut read latency 3x; SQL indexes — 2.2x. Critical logic covered by unit & integration tests (Testcontainers, `httptest`) — **80%+ coverage**, load-tested with k6. Wrapped in Docker Compose with health checks and graceful shutdown.
+Moved from [monolith](https://github.com/meteoradev/blog-api) to microservices: gRPC for sync calls, Kafka for async. Redis Cache-Aside cut read latency 3x; SQL indexes — 2.2x. Critical logic covered by unit & integration tests (Testcontainers, `httptest`) — **80%+ coverage**, load-tested with k6. Wrapped in Docker Compose with health checks and graceful shutdown.
 
 **[link-flow](https://github.com/meteoradev/link-flow)** — FastAPI + PostgreSQL + Redis service.  
 Pytest suite at **85% coverage**, Docker Compose for isolated test runs, OpenAPI/Swagger docs, manual checks via Postman.
