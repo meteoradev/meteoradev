@@ -48,7 +48,7 @@ Filters messages by user activity, publish time, blacklists and per-chat setting
 
 ## 🤝 Open to
 
-- **Junior / Intern Backend Developer** roles (Go or Python)
+- Junior / Intern roles in **backend, platform/DevOps/SRE**
 - Paid internships, mentorship-friendly teams, code review culture
 - Open-source projects where Go/Python backend help is welcome
 
