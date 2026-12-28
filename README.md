@@ -1,8 +1,7 @@
 # Hi, I'm Vladislav 👋
 
-**Backend / Platform Engineer**. Go, Python, Linux, Docker.
+**Backend / DevOps**. Go, Python, Linux, Docker.
 I build services end-to-end: API, databases, cache, queues, tests, Docker.  
-Language is a tool - I pick it for the task, not the other way around.
 
 Based in Rostov-on-Don, Russia · open to remote  
 **Email:** vlaseyar@gmail.com  
